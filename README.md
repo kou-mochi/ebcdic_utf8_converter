@@ -16,11 +16,8 @@ IBMメインフレームとのデータ交換を目的とした、EBCDIC(CCSID 9
 
 ## インストール
 
-```bash
-# プロジェクトディレクトリに配置
-# 必要な変換テーブルファイルも同じディレクトリに配置してください:
-# - Cp290-utf8.txt (1バイト文字変換テーブル)
-# - Cp930-UTF8.csv (2バイト文字変換テーブル)
+```
+pip install dict/ebcdic_utf8_converter-1.0.0-py3-none-any.whl
 ```
 
 ## 必要要件
