@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ebcdic-utf8-converter"
+version = "1.0.0"
+description = "EBCDIC (CCSID 930) と UTF-8 の相互変換ライブラリ"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: General",
+]
+keywords = ["ebcdic", "utf8", "encoding", "conversion", "mainframe", "ccsid930"]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/ebcdic-utf8-converter"
+Repository = "https://github.com/yourusername/ebcdic-utf8-converter"
+
+[tool.setuptools]
+packages = ["ebcdic_utf8_converter"]
+
+[tool.setuptools.package-data]
+ebcdic_utf8_converter = ["*.txt", "*.csv"]
