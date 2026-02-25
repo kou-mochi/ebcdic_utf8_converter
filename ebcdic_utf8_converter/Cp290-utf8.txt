@@ -1,0 +1,17 @@
+    0	1	2	3	4	5	6	7	8	9	A	B	C	D	E	F
+0	NUL	DLE	DS		SP	&	-	[	]	ｿ	~	＾	{	}	$	0
+1	SOH	DC1	SOS		｡	ｪ	/	i	ｱ	ﾀ	¯	￠	A	J	€	1
+2	STX	DC2	FS	SYN	｢	ｫ	a	j	ｲ	ﾁ	ﾍ	＼	B	K	S	2
+3	ETX	DC3	WUS	IR	｣	ｬ	b	k	ｳ	ﾂ	ﾎ	t	C	L	T	3
+4	SEL	RES/ENP	BYP/INP	PP	､	ｭ	c	l	ｴ	ﾃ	ﾏ	u	D	M	U	4
+5	HT	NL	LF	TRN	･	ｮ	d	m	ｵ	ﾄ	ﾐ	v	E	N	V	5
+6	RNL	BS	ETB	NBS	ｦ	ｯ	e	n	ｶ	ﾅ	ﾑ	w	F	O	W	6
+7	DEL	POC	ESC	EOT	ｧ		f	o	ｷ	ﾆ	ﾒ	x	G	P	X	7
+8	GE	CAN	SA	SBS	ｨ	ｰ	g	p	ｸ	ﾇ	ﾓ	y	H	Q	Y	8
+9	SPS	EM	SFE	IT	ｩ		h	`	ｹ	ﾈ	ﾔ	z	I	R	Z	9
+A	RPT	UBS	SM/SW	RFF	￡	!		:	ｺ	ﾉ	ﾕ	ﾚ				
+B	VT	CU1	CSP	CU3	.	￥	,	#	q	r	s	ﾛ				
+C	FF	IFS	MFA	DC4	<	＊	%	@	ｻ		ﾖ	ﾜ				
+D	CR	IGS	ENQ	NAK	(	)	_	'	ｼ	ﾊ	ﾗ	ﾝ				
+E	SO/LS1	IRS	ACK		+	;	>	=	ｽ	ﾋ	ﾘ	ﾞ				
+F	SI/LS0	IUS/ITB	BEL	SUB	｜	￢	?	”	ｾ	ﾌ	ﾙ	ﾟ				EO
